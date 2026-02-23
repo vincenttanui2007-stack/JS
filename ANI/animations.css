@@ -1,0 +1,18 @@
+.cta {
+   background-color: rgb(255, 0, 191);
+   color: white;
+   padding: 10px 20px;
+   border-radius: 5px;
+   text-decoration: none;
+   font-size: 18px; 
+
+}
+.cta:hover{
+    background-color: rgb(134, 19, 86);
+    transform: scale(1.1);
+    background-color: greenyellow;
+}
+.no.cta:hover{
+    transform: translateY(60px);
+    background-color: black;
+}
